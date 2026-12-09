@@ -1,0 +1,816 @@
+customer_id,account_type,account_balance,customer_segment,age_band,province
+C00059,Cheque,7844.38,Family Banking,25-34,Eastern Cape
+C00078,Business,6910.93,Small Business,25-34,Gauteng
+C00850,Business,17293.4,Small Business,25-34,Kwazulu-Natal
+C00277,Savings,6705.43,Premium,25-34,Eastern Cape
+C00632,Business,7306.28,Small Business,25-34,North West
+C00685,Cheque,6618.59,Premium,65+,Gauteng
+C00728,Savings,-354.89,Everyday Banking,25-34,Gauteng
+C00849,Business,6876.76,Small Business,55-64,Northern Cape
+C00207,Student,6526.26,Young Professional,25-34,Western Cape
+C00034,Savings,25490.71,Everyday Banking,65+,Gauteng
+C00347,Savings,6048.56,Family Banking,45-54,Gauteng
+C00108,Savings,4179.57,Young Professional,18-24,Eastern Cape
+C00021,Business,28134.3,Small Business,25-34,Gauteng
+C00305,Cheque,3252.9,Everyday Banking,35-44,Gauteng
+C00751,Business,13101.5,Family Banking,25-34,Kwazulu-Natal
+C00477,Savings,5015.77,Family Banking,65+,Western Cape
+C00266,Business,8512.32,Small Business,45-54,Western Cape
+C00553,Student,3377.05,Everyday Banking,45-54,Free State
+C00199,Cheque,3184.83,Young Professional,18-24,Limpopo
+C00014,Student,6028.0,Premium,35-44,Mpumalanga
+C00645,Cheque,18425.14,Premium,25-34,Kwazulu-Natal
+C00527,Business,13717.15,Small Business,55-64,Mpumalanga
+C00644,Cheque,34025.76,Everyday Banking,25-34,Kwazulu-Natal
+C00032,Savings,6667.78,Everyday Banking,45-54,Limpopo
+C00710,Savings,-757.98,Premium,45-54,Western Cape
+C00524,Cheque,14596.75,Everyday Banking,25-34,Free State
+C00474,Business,14580.34,Small Business,35-44,Eastern Cape
+C00734,Cheque,8665.8,Everyday Banking,45-54,Gauteng
+C00495,Savings,5506.27,Everyday Banking,55-64,Limpopo
+C00489,Business,1096.41,Family Banking,65+,Mpumalanga
+C00843,Cheque,1010.67,Everyday Banking,25-34,Kwazulu-Natal
+C00640,Savings,1294.62,Young Professional,18-24,Western Cape
+C00371,Business,27248.98,Small Business,35-44,Gauteng
+C00597,Cheque,2291.45,Everyday Banking,25-34,Kwazulu-Natal
+C00329,Business,29488.54,Young Professional,35-44,Kwazulu-Natal
+C00195,Business,10153.29,Everyday Banking,45-54,Kwazulu-Natal
+C00504,Savings,39915.81,Premium,35-44,Western Cape
+C00791,Savings,12098.54,Young Professional,25-34,Western Cape
+C00792,Cheque,4210.12,Everyday Banking,55-64,Gauteng
+C00289,Cheque,14945.67,Family Banking,35-44,Eastern Cape
+C00444,Business,3850.11,Small Business,45-54,Gauteng
+C00180,Business,6835.18,Small Business,18-24,Eastern Cape
+C00848,Cheque,12523.82,Everyday Banking,25-34,Mpumalanga
+C00836,Business,22221.01,Small Business,35-44,Gauteng
+C00549,Cheque,30658.91,Family Banking,18-24,Western Cape
+C00682,Savings,2119.18,Young Professional,18-24,Gauteng
+C00604,Savings,23085.52,Young Professional,35-44,North West
+C00501,Savings,-257.9,Everyday Banking,55-64,Gauteng
+C00046,Savings,36762.14,Young Professional,55-64,Limpopo
+C00382,Savings,22754.37,Young Professional,25-34,Gauteng
+C00569,Cheque,12836.08,Young Professional,65+,Kwazulu-Natal
+C00572,Savings,25519.66,Everyday Banking,65+,Gauteng
+C00313,Cheque,4095.97,Premium,45-54,Western Cape
+C00801,Cheque,3188.46,Young Professional,25-34,Limpopo
+C00139,Cheque,8636.41,Young Professional,55-64,Western Cape
+C00422,Business,13487.4,Everyday Banking,55-64,Western Cape
+C00582,Business,1750.05,Small Business,45-54,Gauteng
+C00588,Savings,4122.08,Family Banking,35-44,Mpumalanga
+C00548,Business,3179.14,Small Business,25-34,Mpumalanga
+C00236,Cheque,12381.2,Everyday Banking,35-44,Unknown
+C00131,Savings,-2562.42,Family Banking,65+,Limpopo
+C00536,Business,5697.47,Small Business,45-54,Gauteng
+C00506,Cheque,4657.66,Premium,55-64,Gauteng
+C00150,Savings,-88.28,Family Banking,25-34,Gauteng
+C00595,Business,3457.86,Everyday Banking,25-34,Free State
+C00383,Business,2789.71,Small Business,25-34,Kwazulu-Natal
+C00563,Savings,14499.92,Family Banking,18-24,Mpumalanga
+C00141,Savings,18126.66,Family Banking,18-24,Gauteng
+C00018,Student,2885.11,Everyday Banking,45-54,Gauteng
+C00660,Business,3042.49,Premium,65+,Eastern Cape
+C00514,Student,23487.61,Everyday Banking,55-64,Kwazulu-Natal
+C00025,Savings,1052.65,Young Professional,18-24,Gauteng
+C00711,Business,21960.34,Young Professional,55-64,North West
+C00681,Business,7987.33,Small Business,45-54,Western Cape
+C00819,Cheque,2327.26,Family Banking,45-54,Free State
+C00334,Student,49564.49,Everyday Banking,65+,Kwazulu-Natal
+C00412,Business,-1452.27,Everyday Banking,18-24,Free State
+C00340,Savings,34362.33,Premium,25-34,Kwazulu-Natal
+C00129,Business,1760.93,Premium,18-24,Gauteng
+C00482,Business,44731.15,Small Business,35-44,Western Cape
+C00237,Savings,1429.7,Everyday Banking,18-24,Mpumalanga
+C00785,Business,5068.15,Family Banking,35-44,Gauteng
+C00491,Savings,27793.26,Everyday Banking,45-54,Western Cape
+C00500,Savings,3818.03,Premium,18-24,Gauteng
+C00300,Student,24715.6,Premium,45-54,Gauteng
+C00045,Savings,9575.97,Family Banking,55-64,Gauteng
+C00027,Savings,7426.53,Premium,25-34,Eastern Cape
+C00358,Business,26656.97,Family Banking,35-44,Western Cape
+C00071,Business,39197.48,Small Business,25-34,Gauteng
+C00512,Business,4394.95,Small Business,18-24,Eastern Cape
+C00749,Savings,6247.18,Young Professional,18-24,Limpopo
+C00557,Cheque,17795.11,Everyday Banking,25-34,Kwazulu-Natal
+C00134,Cheque,5142.31,Premium,45-54,North West
+C00733,Savings,5099.26,Family Banking,35-44,Kwazulu-Natal
+C00752,Business,35947.71,Family Banking,55-64,Gauteng
+C00167,Savings,39871.36,Everyday Banking,25-34,Gauteng
+C00624,Business,14.54,Small Business,35-44,Western Cape
+C00246,Business,25950.62,Everyday Banking,18-24,Gauteng
+C00026,Cheque,1611.57,Everyday Banking,25-34,Western Cape
+C00764,Savings,4613.58,Everyday Banking,35-44,North West
+C00526,Cheque,15402.4,Premium,18-24,Eastern Cape
+C00830,Savings,1041.62,Young Professional,45-54,Eastern Cape
+C00391,Savings,16870.14,Young Professional,45-54,Gauteng
+C00719,Business,-1173.18,Small Business,45-54,Western Cape
+C00055,Business,23494.25,Everyday Banking,35-44,Limpopo
+C00285,Business,24578.93,Small Business,35-44,Kwazulu-Natal
+C00044,Savings,-6658.71,Young Professional,35-44,Gauteng
+C00832,Business,27099.45,Small Business,45-54,Western Cape
+C00694,Business,3652.06,Small Business,35-44,Western Cape
+C00723,Business,2973.29,Small Business,25-34,Eastern Cape
+C00799,Savings,38654.65,Premium,25-34,Western Cape
+C00636,Business,19447.62,Family Banking,55-64,Kwazulu-Natal
+C00325,Savings,6630.84,Everyday Banking,35-44,Eastern Cape
+C00062,Student,13560.24,Everyday Banking,25-34,North West
+C00364,Business,4005.22,Small Business,18-24,Mpumalanga
+C00835,Business,11246.27,Premium,35-44,Kwazulu-Natal
+C00394,Business,10437.0,Family Banking,25-34,Gauteng
+C00230,Student,7421.0,Everyday Banking,45-54,Gauteng
+C00097,Business,4770.28,Family Banking,25-34,Gauteng
+C00123,Student,3393.64,Premium,35-44,Kwazulu-Natal
+C00642,Savings,10117.08,Young Professional,25-34,Gauteng
+C00825,Savings,7319.14,Family Banking,25-34,Free State
+C00238,Business,6829.18,Small Business,35-44,Kwazulu-Natal
+C00677,Business,1665.37,Small Business,18-24,Gauteng
+C00257,Cheque,3739.48,Premium,55-64,Limpopo
+C00220,Cheque,13343.17,Family Banking,18-24,Gauteng
+C00568,Cheque,3537.16,Everyday Banking,18-24,Western Cape
+C00179,Savings,22579.63,Young Professional,25-34,Unknown
+C00686,Savings,11241.24,Young Professional,25-34,Gauteng
+C00290,Business,10690.8,Everyday Banking,55-64,Gauteng
+C00583,Savings,3997.82,Family Banking,25-34,Gauteng
+C00070,Business,-3374.0,Small Business,45-54,Free State
+C00408,Cheque,5978.1,Everyday Banking,45-54,Western Cape
+C00259,Savings,-1358.31,Everyday Banking,18-24,Eastern Cape
+C00765,Savings,2312.29,Family Banking,18-24,North West
+C00114,Student,3073.91,Young Professional,18-24,Western Cape
+C00426,Cheque,6293.1,Premium,25-34,Western Cape
+C00121,Cheque,13032.67,Family Banking,35-44,Kwazulu-Natal
+C00234,Cheque,15279.51,Premium,25-34,Gauteng
+C00411,Business,8061.12,Young Professional,35-44,Kwazulu-Natal
+C00069,Business,3472.48,Small Business,35-44,Western Cape
+C00387,Cheque,14584.11,Premium,45-54,Unknown
+C00263,Business,10238.13,Small Business,55-64,Western Cape
+C00698,Student,40396.64,Premium,45-54,Northern Cape
+C00049,Cheque,33225.51,Premium,25-34,Western Cape
+C00354,Savings,7721.07,Everyday Banking,35-44,Mpumalanga
+C00385,Cheque,3187.56,Everyday Banking,25-34,Western Cape
+C00613,Savings,8074.5,Everyday Banking,25-34,North West
+C00483,Savings,18669.28,Family Banking,35-44,Kwazulu-Natal
+C00085,Business,10701.16,Small Business,35-44,Gauteng
+C00658,Savings,-331.91,Young Professional,35-44,Eastern Cape
+C00732,Student,4709.32,Young Professional,45-54,Northern Cape
+C00267,Business,5863.87,Young Professional,25-34,Gauteng
+C00286,Business,4223.46,Small Business,35-44,Kwazulu-Natal
+C00713,Savings,2339.75,Family Banking,35-44,Gauteng
+C00842,Cheque,17255.03,Premium,25-34,Gauteng
+C00756,Cheque,28189.89,Everyday Banking,45-54,Gauteng
+C00312,Business,22155.47,Small Business,18-24,Gauteng
+C00166,Student,-173.25,Young Professional,35-44,Gauteng
+C00413,Business,62196.63,Small Business,18-24,Gauteng
+C00627,Savings,5061.63,Everyday Banking,55-64,Unknown
+C00415,Savings,819.91,Young Professional,25-34,Western Cape
+C00407,Cheque,-2907.72,Everyday Banking,25-34,Kwazulu-Natal
+C00306,Savings,4814.86,Premium,25-34,North West
+C00729,Student,17703.87,Family Banking,25-34,Kwazulu-Natal
+C00344,Business,1152.3,Small Business,25-34,Limpopo
+C00279,Cheque,2537.54,Everyday Banking,35-44,Kwazulu-Natal
+C00105,Savings,7534.95,Everyday Banking,35-44,Eastern Cape
+C00811,Savings,1888.96,Young Professional,35-44,Eastern Cape
+C00146,Student,1635.77,Young Professional,35-44,Gauteng
+C00479,Savings,4591.27,Premium,25-34,Eastern Cape
+C00487,Business,6969.91,Small Business,25-34,Gauteng
+C00545,Cheque,16928.01,Everyday Banking,45-54,Western Cape
+C00466,Business,-576.7,Small Business,25-34,Kwazulu-Natal
+C00559,Business,2717.2,Premium,35-44,Unknown
+C00118,Student,4970.56,Everyday Banking,18-24,North West
+C00480,Business,14.67,Small Business,25-34,Western Cape
+C00156,Savings,26431.49,Everyday Banking,25-34,Western Cape
+C00186,Savings,4464.48,Young Professional,45-54,Western Cape
+C00700,Cheque,5053.15,Everyday Banking,65+,Gauteng
+C00790,Savings,8589.38,Premium,45-54,Gauteng
+C00827,Savings,19994.44,Everyday Banking,25-34,Gauteng
+C00481,Savings,-35.01,Family Banking,35-44,Western Cape
+C00120,Cheque,5000.66,Everyday Banking,65+,Western Cape
+C00315,Cheque,21234.72,Everyday Banking,18-24,Kwazulu-Natal
+C00310,Business,-1634.19,Small Business,65+,Gauteng
+C00073,Cheque,15923.16,Everyday Banking,18-24,Gauteng
+C00468,Business,1201.77,Everyday Banking,45-54,Gauteng
+C00717,Cheque,25447.87,Young Professional,35-44,Eastern Cape
+C00675,Savings,11043.97,Family Banking,45-54,Eastern Cape
+C00567,Cheque,931.63,Family Banking,35-44,Eastern Cape
+C00188,Cheque,4515.52,Premium,18-24,Mpumalanga
+C00185,Business,3297.86,Young Professional,25-34,Western Cape
+C00743,Cheque,1923.55,Premium,25-34,Gauteng
+C00214,Student,34951.24,Everyday Banking,25-34,Gauteng
+C00225,Student,1984.05,Everyday Banking,18-24,Gauteng
+C00001,Student,1893.01,Young Professional,45-54,Kwazulu-Natal
+C00740,Business,3583.26,Family Banking,25-34,Free State
+C00672,Savings,3017.69,Everyday Banking,18-24,Western Cape
+C00530,Cheque,5949.09,Young Professional,18-24,Limpopo
+C00634,Savings,12020.2,Everyday Banking,45-54,Free State
+C00128,Business,26576.73,Premium,35-44,Western Cape
+C00297,Student,6574.73,Everyday Banking,45-54,Gauteng
+C00378,Business,137.82,Family Banking,45-54,Eastern Cape
+C00033,Cheque,14029.66,Everyday Banking,25-34,Gauteng
+C00251,Cheque,3514.88,Everyday Banking,55-64,Eastern Cape
+C00176,Savings,3023.79,Young Professional,25-34,Gauteng
+C00204,Student,6941.81,Everyday Banking,55-64,Western Cape
+C00774,Business,5199.77,Young Professional,25-34,Kwazulu-Natal
+C00010,Savings,11937.89,Everyday Banking,45-54,Western Cape
+C00392,Business,1092.85,Small Business,35-44,Gauteng
+C00643,Business,8045.1,Small Business,25-34,Mpumalanga
+C00363,Cheque,2467.65,Premium,35-44,Kwazulu-Natal
+C00293,Savings,8261.51,Everyday Banking,35-44,Northern Cape
+C00651,Savings,2758.1,Family Banking,45-54,Gauteng
+C00337,Savings,1434.2,Family Banking,25-34,Western Cape
+C00701,Business,2962.73,Small Business,65+,North West
+C00142,Cheque,713.84,Young Professional,25-34,Western Cape
+C00173,Business,4125.76,Small Business,25-34,Western Cape
+C00288,Business,-2599.87,Small Business,45-54,Free State
+C00431,Savings,6946.07,Everyday Banking,25-34,Gauteng
+C00520,Cheque,22281.88,Everyday Banking,65+,Eastern Cape
+C00776,Business,30097.57,Everyday Banking,55-64,Western Cape
+C00430,Cheque,6383.61,Everyday Banking,65+,Gauteng
+C00423,Business,5841.31,Family Banking,25-34,Western Cape
+C00043,Cheque,33861.99,Everyday Banking,35-44,Gauteng
+C00620,Business,6388.23,Everyday Banking,18-24,Free State
+C00464,Business,25253.63,Small Business,55-64,Gauteng
+C00369,Business,3460.35,Small Business,25-34,Kwazulu-Natal
+C00712,Savings,-663.48,Family Banking,45-54,Gauteng
+C00011,Cheque,6396.86,Everyday Banking,18-24,Mpumalanga
+C00023,Business,1821.17,Small Business,18-24,Eastern Cape
+C00377,Savings,19737.46,Young Professional,35-44,Kwazulu-Natal
+C00203,Savings,17147.29,Young Professional,65+,Free State
+C00638,Savings,20689.21,Young Professional,25-34,Gauteng
+C00093,Savings,2727.32,Everyday Banking,18-24,Gauteng
+C00513,Savings,32717.22,Young Professional,35-44,Western Cape
+C00241,Cheque,9384.5,Everyday Banking,25-34,Western Cape
+C00157,Savings,16874.0,Family Banking,35-44,Eastern Cape
+C00319,Business,19058.48,Small Business,35-44,Gauteng
+C00680,Student,25768.15,Family Banking,55-64,Gauteng
+C00332,Savings,843.23,Premium,25-34,Free State
+C00635,Savings,10932.78,Family Banking,45-54,Eastern Cape
+C00104,Cheque,12204.12,Premium,35-44,Western Cape
+C00654,Business,4202.37,Everyday Banking,25-34,Gauteng
+C00327,Business,2242.84,Family Banking,45-54,Free State
+C00058,Business,28786.17,Small Business,45-54,Western Cape
+C00442,Savings,6688.82,Everyday Banking,45-54,Western Cape
+C00656,Business,30.59,Small Business,25-34,Unknown
+C00292,Business,26513.11,Everyday Banking,45-54,Western Cape
+C00820,Business,1431.59,Small Business,25-34,Free State
+C00795,Business,7622.78,Family Banking,45-54,Kwazulu-Natal
+C00227,Student,1995.61,Young Professional,45-54,Western Cape
+C00516,Cheque,12585.78,Everyday Banking,45-54,Western Cape
+C00573,Savings,22274.58,Young Professional,35-44,Gauteng
+C00271,Business,5560.14,Small Business,25-34,Limpopo
+C00807,Student,4117.54,Everyday Banking,25-34,Western Cape
+C00625,Business,26662.82,Family Banking,65+,Western Cape
+C00821,Savings,5063.57,Young Professional,55-64,Limpopo
+C00605,Savings,3219.31,Young Professional,18-24,Western Cape
+C00596,Business,4231.81,Small Business,55-64,Western Cape
+C00067,Business,4940.14,Small Business,45-54,Eastern Cape
+C00224,Business,12868.92,Small Business,35-44,Gauteng
+C00291,Business,40580.29,Small Business,25-34,Eastern Cape
+C00708,Savings,25071.19,Young Professional,35-44,Kwazulu-Natal
+C00797,Cheque,16041.58,Young Professional,25-34,Western Cape
+C00054,Savings,3424.28,Family Banking,45-54,Gauteng
+C00077,Student,975.85,Family Banking,35-44,Gauteng
+C00135,Business,38977.4,Small Business,35-44,Gauteng
+C00503,Cheque,2312.62,Everyday Banking,18-24,Gauteng
+C00126,Cheque,7612.05,Family Banking,25-34,Free State
+C00375,Cheque,4718.36,Family Banking,25-34,Limpopo
+C00211,Cheque,7884.09,Everyday Banking,25-34,North West
+C00396,Savings,22850.58,Everyday Banking,35-44,Western Cape
+C00770,Savings,4655.74,Premium,18-24,North West
+C00007,Business,11471.49,Young Professional,25-34,Western Cape
+C00560,Business,21496.56,Small Business,18-24,Gauteng
+C00775,Savings,11738.64,Premium,18-24,Western Cape
+C00233,Savings,46945.67,Family Banking,18-24,Free State
+C00162,Student,2912.9,Everyday Banking,35-44,Kwazulu-Natal
+C00705,Savings,1144.08,Young Professional,18-24,Western Cape
+C00100,Business,-2554.68,Small Business,45-54,Eastern Cape
+C00622,Student,3133.57,Young Professional,35-44,Limpopo
+C00448,Cheque,2984.13,Everyday Banking,18-24,Eastern Cape
+C00248,Business,7751.9,Everyday Banking,45-54,Eastern Cape
+C00416,Cheque,6303.53,Family Banking,55-64,Western Cape
+C00366,Cheque,5370.14,Young Professional,18-24,Kwazulu-Natal
+C00136,Cheque,10003.46,Premium,25-34,Kwazulu-Natal
+C00462,Savings,6360.84,Premium,18-24,Gauteng
+C00769,Savings,5499.81,Everyday Banking,35-44,Limpopo
+C00793,Business,-466.56,Small Business,35-44,Gauteng
+C00697,Business,8453.66,Small Business,65+,Gauteng
+C00478,Savings,8055.13,Everyday Banking,25-34,Limpopo
+C00555,Business,7862.4,Small Business,55-64,Gauteng
+C00338,Savings,14924.92,Premium,55-64,Kwazulu-Natal
+C00087,Cheque,19733.96,Young Professional,35-44,Gauteng
+C00486,Savings,6450.61,Everyday Banking,45-54,Eastern Cape
+C00389,Business,38766.18,Small Business,25-34,Gauteng
+C00182,Business,7876.26,Family Banking,18-24,Free State
+C00028,Savings,4115.99,Everyday Banking,25-34,Gauteng
+C00449,Cheque,13886.05,Young Professional,18-24,Gauteng
+C00143,Savings,4482.02,Premium,35-44,Free State
+C00254,Savings,16966.91,Premium,45-54,Mpumalanga
+C00695,Savings,18799.99,Everyday Banking,25-34,Gauteng
+C00838,Savings,17443.2,Everyday Banking,25-34,Western Cape
+C00222,Business,3337.52,Small Business,35-44,Gauteng
+C00294,Savings,3148.46,Family Banking,35-44,Kwazulu-Natal
+C00193,Business,5730.59,Young Professional,18-24,Limpopo
+C00519,Business,1124.91,Everyday Banking,55-64,Limpopo
+C00217,Cheque,1723.25,Young Professional,18-24,Gauteng
+C00304,Business,21790.61,Everyday Banking,45-54,Gauteng
+C00402,Cheque,5514.28,Everyday Banking,18-24,Free State
+C00296,Savings,225.24,Premium,35-44,Mpumalanga
+C00307,Cheque,7249.99,Young Professional,25-34,Gauteng
+C00684,Student,39680.61,Everyday Banking,65+,Free State
+C00178,Cheque,33311.06,Everyday Banking,45-54,Kwazulu-Natal
+C00406,Savings,26479.09,Young Professional,35-44,North West
+C00321,Cheque,34339.13,Family Banking,35-44,Gauteng
+C00324,Cheque,40830.24,Family Banking,45-54,Gauteng
+C00386,Savings,16275.41,Family Banking,35-44,Gauteng
+C00260,Business,46.79,Everyday Banking,18-24,Gauteng
+C00794,Savings,8970.08,Everyday Banking,18-24,Gauteng
+C00099,Business,2424.17,Young Professional,25-34,Mpumalanga
+C00796,Savings,8802.74,Everyday Banking,25-34,Gauteng
+C00577,Savings,3741.74,Premium,18-24,Kwazulu-Natal
+C00400,Savings,760.39,Everyday Banking,18-24,Mpumalanga
+C00828,Cheque,8858.24,Young Professional,45-54,Kwazulu-Natal
+C00060,Savings,8910.0,Everyday Banking,35-44,Gauteng
+C00353,Business,13726.48,Family Banking,25-34,Gauteng
+C00518,Savings,1324.94,Everyday Banking,45-54,Western Cape
+C00065,Cheque,367.97,Premium,35-44,Gauteng
+C00341,Savings,22244.92,Premium,35-44,Kwazulu-Natal
+C00707,Business,9414.33,Everyday Banking,45-54,Gauteng
+C00691,Savings,13723.88,Everyday Banking,35-44,Western Cape
+C00517,Business,3464.18,Everyday Banking,25-34,Gauteng
+C00314,Savings,2950.99,Everyday Banking,45-54,Western Cape
+C00218,Business,3971.28,Small Business,25-34,Gauteng
+C00088,Cheque,2488.27,Young Professional,35-44,Limpopo
+C00349,Cheque,2759.91,Everyday Banking,25-34,Free State
+C00570,Cheque,12320.81,Family Banking,35-44,Gauteng
+C00556,Cheque,1536.35,Family Banking,18-24,Gauteng
+C00061,Student,4288.73,Premium,55-64,Western Cape
+C00153,Cheque,5594.8,Young Professional,18-24,Free State
+C00035,Cheque,7286.65,Young Professional,25-34,North West
+C00355,Savings,790.55,Everyday Banking,35-44,Mpumalanga
+C00140,Savings,14340.76,Everyday Banking,45-54,Kwazulu-Natal
+C00745,Business,3711.26,Small Business,45-54,North West
+C00469,Business,21561.79,Young Professional,45-54,Kwazulu-Natal
+C00198,Student,4829.97,Young Professional,18-24,Kwazulu-Natal
+C00424,Savings,13526.14,Young Professional,25-34,Gauteng
+C00619,Business,31143.41,Premium,35-44,Limpopo
+C00817,Business,5770.22,Small Business,35-44,Kwazulu-Natal
+C00782,Cheque,1979.93,Family Banking,35-44,Gauteng
+C00532,Cheque,31549.54,Premium,35-44,Gauteng
+C00362,Business,15622.6,Small Business,45-54,Free State
+C00699,Savings,12446.74,Family Banking,25-34,Kwazulu-Natal
+C00456,Savings,30273.39,Everyday Banking,35-44,Eastern Cape
+C00716,Business,5644.76,Small Business,65+,Kwazulu-Natal
+C00780,Savings,22783.45,Family Banking,25-34,Gauteng
+C00216,Business,11054.8,Small Business,35-44,Western Cape
+C00434,Savings,1046.02,Young Professional,18-24,Limpopo
+C00264,Business,4978.43,Premium,65+,Western Cape
+C00276,Student,21907.74,Everyday Banking,55-64,Mpumalanga
+C00006,Savings,5220.91,Family Banking,25-34,Western Cape
+C00823,Savings,24244.33,Premium,18-24,Limpopo
+C00616,Business,1944.22,Premium,35-44,Kwazulu-Natal
+C00566,Business,2523.43,Small Business,55-64,Western Cape
+C00683,Cheque,23601.72,Everyday Banking,45-54,Western Cape
+C00806,Savings,7462.99,Young Professional,18-24,Gauteng
+C00339,Business,21810.14,Young Professional,35-44,Limpopo
+C00663,Cheque,23141.75,Young Professional,25-34,Western Cape
+C00228,Savings,3176.15,Everyday Banking,35-44,Gauteng
+C00510,Savings,22952.03,Everyday Banking,25-34,Gauteng
+C00581,Business,4863.02,Premium,35-44,Gauteng
+C00152,Cheque,432.76,Everyday Banking,25-34,Western Cape
+C00189,Savings,1854.03,Family Banking,18-24,Free State
+C00641,Business,24265.46,Small Business,18-24,Gauteng
+C00083,Savings,2558.75,Young Professional,25-34,Eastern Cape
+C00016,Savings,4465.41,Young Professional,45-54,Western Cape
+C00509,Student,7254.73,Young Professional,35-44,Western Cape
+C00200,Cheque,8496.75,Premium,45-54,Mpumalanga
+C00022,Savings,4565.23,Everyday Banking,45-54,Kwazulu-Natal
+C00738,Student,5551.72,Young Professional,45-54,Eastern Cape
+C00667,Savings,4602.62,Family Banking,18-24,Kwazulu-Natal
+C00497,Savings,3800.31,Everyday Banking,45-54,Western Cape
+C00831,Savings,6729.73,Young Professional,45-54,Kwazulu-Natal
+C00460,Savings,2451.21,Everyday Banking,55-64,Gauteng
+C00599,Savings,9612.44,Young Professional,55-64,Western Cape
+C00361,Savings,2356.41,Premium,35-44,Western Cape
+C00706,Savings,22445.58,Premium,35-44,Gauteng
+C00191,Savings,4163.09,Everyday Banking,25-34,Eastern Cape
+C00079,Student,3602.81,Everyday Banking,45-54,Eastern Cape
+C00637,Cheque,4218.92,Everyday Banking,18-24,Western Cape
+C00284,Savings,3709.52,Everyday Banking,45-54,Gauteng
+C00447,Student,12905.12,Family Banking,35-44,Kwazulu-Natal
+C00125,Savings,4512.38,Family Banking,65+,Northern Cape
+C00345,Cheque,33620.09,Young Professional,25-34,Kwazulu-Natal
+C00574,Cheque,4483.39,Everyday Banking,18-24,Gauteng
+C00030,Business,2434.1,Small Business,55-64,Kwazulu-Natal
+C00164,Business,29401.54,Family Banking,25-34,Gauteng
+C00541,Cheque,-291.07,Family Banking,25-34,Limpopo
+C00762,Cheque,21296.16,Family Banking,25-34,Western Cape
+C00255,Cheque,18921.83,Everyday Banking,55-64,Gauteng
+C00197,Student,6880.4,Everyday Banking,35-44,Western Cape
+C00348,Cheque,919.3,Premium,25-34,Gauteng
+C00206,Business,-3680.07,Small Business,25-34,Western Cape
+C00336,Cheque,4536.22,Everyday Banking,55-64,Eastern Cape
+C00232,Savings,14039.87,Young Professional,25-34,Kwazulu-Natal
+C00845,Business,6030.27,Small Business,18-24,Eastern Cape
+C00834,Savings,10146.73,Everyday Banking,55-64,Eastern Cape
+C00673,Savings,20746.29,Young Professional,35-44,Kwazulu-Natal
+C00735,Business,23646.83,Small Business,65+,Gauteng
+C00249,Cheque,550.2,Everyday Banking,25-34,Gauteng
+C00281,Business,8447.33,Small Business,55-64,Free State
+C00475,Savings,3583.07,Family Banking,25-34,Free State
+C00722,Student,9449.01,Everyday Banking,35-44,Western Cape
+C00171,Business,-221.53,Small Business,25-34,Kwazulu-Natal
+C00015,Savings,16403.17,Everyday Banking,18-24,Gauteng
+C00252,Business,4216.4,Small Business,45-54,Limpopo
+C00647,Cheque,29406.77,Family Banking,18-24,Kwazulu-Natal
+C00275,Savings,816.02,Everyday Banking,45-54,Western Cape
+C00571,Savings,901.85,Everyday Banking,35-44,Gauteng
+C00502,Business,4876.97,Everyday Banking,25-34,Eastern Cape
+C00576,Business,8027.52,Small Business,35-44,Gauteng
+C00484,Cheque,1858.78,Family Banking,35-44,Free State
+C00650,Cheque,4534.58,Everyday Banking,25-34,Gauteng
+C00584,Cheque,33747.61,Family Banking,18-24,Western Cape
+C00528,Student,24737.86,Everyday Banking,18-24,Gauteng
+C00052,Savings,10707.4,Family Banking,18-24,Kwazulu-Natal
+C00109,Savings,28694.42,Family Banking,18-24,Unknown
+C00721,Business,38049.6,Everyday Banking,25-34,Gauteng
+C00038,Savings,8801.73,Everyday Banking,55-64,Gauteng
+C00621,Business,2716.3,Everyday Banking,65+,Gauteng
+C00403,Cheque,2965.61,Everyday Banking,55-64,Kwazulu-Natal
+C00282,Cheque,2599.81,Family Banking,18-24,Western Cape
+C00024,Business,10594.02,Small Business,45-54,Western Cape
+C00533,Business,6137.98,Small Business,25-34,Gauteng
+C00463,Business,4231.18,Small Business,25-34,Free State
+C00757,Savings,6881.78,Everyday Banking,65+,Kwazulu-Natal
+C00075,Business,32347.31,Small Business,35-44,Gauteng
+C00507,Savings,4336.96,Young Professional,45-54,Northern Cape
+C00783,Business,4566.4,Premium,45-54,Free State
+C00443,Savings,14963.24,Young Professional,35-44,Free State
+C00589,Business,5648.39,Family Banking,45-54,Gauteng
+C00767,Savings,1798.85,Family Banking,18-24,North West
+C00002,Savings,1097.26,Everyday Banking,18-24,Limpopo
+C00534,Cheque,3049.87,Young Professional,45-54,Mpumalanga
+C00561,Business,1276.11,Small Business,35-44,Northern Cape
+C00112,Business,24844.34,Small Business,65+,Eastern Cape
+C00602,Cheque,31018.49,Family Banking,25-34,Gauteng
+C00301,Savings,16440.3,Family Banking,18-24,Gauteng
+C00013,Savings,2621.4,Young Professional,65+,Eastern Cape
+C00320,Student,6022.44,Everyday Banking,18-24,Western Cape
+C00328,Business,16474.06,Everyday Banking,18-24,Mpumalanga
+C00268,Savings,2718.55,Young Professional,25-34,Gauteng
+C00080,Savings,7560.76,Young Professional,18-24,Gauteng
+C00148,Savings,31372.9,Everyday Banking,18-24,Kwazulu-Natal
+C00841,Business,3804.48,Small Business,45-54,Gauteng
+C00372,Savings,10312.62,Everyday Banking,25-34,Eastern Cape
+C00742,Business,15298.43,Small Business,45-54,Kwazulu-Natal
+C00689,Savings,2988.66,Everyday Banking,55-64,Gauteng
+C00262,Business,-218.78,Small Business,25-34,Gauteng
+C00269,Savings,-891.62,Everyday Banking,65+,Western Cape
+C00111,Student,15582.74,Everyday Banking,25-34,Western Cape
+C00106,Business,26579.11,Small Business,18-24,Western Cape
+C00585,Savings,4808.75,Young Professional,18-24,Western Cape
+C00591,Savings,2650.95,Everyday Banking,25-34,Western Cape
+C00618,Cheque,30433.79,Young Professional,25-34,North West
+C00523,Business,2424.86,Small Business,45-54,North West
+C00158,Savings,9082.16,Everyday Banking,45-54,Mpumalanga
+C00244,Savings,7701.3,Family Banking,18-24,Gauteng
+C00522,Cheque,-356.97,Young Professional,18-24,Kwazulu-Natal
+C00090,Cheque,23230.46,Everyday Banking,65+,Kwazulu-Natal
+C00494,Cheque,1796.71,Everyday Banking,25-34,North West
+C00457,Cheque,13318.63,Family Banking,18-24,North West
+C00072,Savings,4674.15,Family Banking,35-44,Kwazulu-Natal
+C00538,Business,-1673.04,Young Professional,25-34,Gauteng
+C00696,Business,12815.67,Everyday Banking,65+,Free State
+C00420,Savings,25955.8,Everyday Banking,25-34,Eastern Cape
+C00687,Business,3709.36,Family Banking,35-44,Gauteng
+C00308,Savings,186.34,Premium,55-64,Gauteng
+C00161,Savings,33966.34,Everyday Banking,25-34,Gauteng
+C00592,Savings,4372.38,Family Banking,18-24,Kwazulu-Natal
+C00303,Student,11860.44,Everyday Banking,25-34,Western Cape
+C00777,Cheque,475.44,Everyday Banking,45-54,Gauteng
+C00020,Business,1952.75,Small Business,25-34,Gauteng
+C00648,Business,5498.42,Everyday Banking,45-54,Free State
+C00335,Cheque,8241.44,Everyday Banking,18-24,Gauteng
+C00215,Cheque,6482.25,Everyday Banking,35-44,Gauteng
+C00493,Savings,3684.76,Everyday Banking,18-24,Free State
+C00826,Student,3254.5,Young Professional,35-44,Gauteng
+C00318,Savings,20599.54,Family Banking,45-54,Limpopo
+C00427,Savings,4575.65,Young Professional,35-44,Gauteng
+C00379,Savings,5064.0,Premium,25-34,Gauteng
+C00096,Cheque,2291.09,Everyday Banking,35-44,Limpopo
+C00750,Savings,21558.26,Everyday Banking,25-34,Limpopo
+C00350,Savings,3476.93,Young Professional,35-44,Eastern Cape
+C00558,Savings,6262.0,Everyday Banking,45-54,Gauteng
+C00690,Student,-2678.42,Young Professional,45-54,Gauteng
+C00800,Business,31769.46,Premium,18-24,Western Cape
+C00814,Savings,784.58,Family Banking,25-34,Gauteng
+C00127,Savings,3335.08,Family Banking,55-64,Free State
+C00508,Cheque,6892.1,Everyday Banking,25-34,Kwazulu-Natal
+C00490,Savings,5724.14,Family Banking,35-44,Free State
+C00177,Student,2841.41,Everyday Banking,25-34,Free State
+C00051,Savings,3096.16,Family Banking,25-34,Mpumalanga
+C00465,Cheque,10455.24,Family Banking,55-64,Eastern Cape
+C00741,Savings,3974.84,Everyday Banking,25-34,North West
+C00365,Cheque,3407.22,Family Banking,25-34,Kwazulu-Natal
+C00639,Business,4129.21,Small Business,18-24,North West
+C00702,Student,20015.99,Young Professional,45-54,Gauteng
+C00068,Savings,2112.23,Young Professional,45-54,Free State
+C00401,Savings,9751.82,Everyday Banking,25-34,Western Cape
+C00610,Savings,4365.32,Young Professional,35-44,Gauteng
+C00342,Savings,4185.0,Family Banking,45-54,Mpumalanga
+C00436,Business,31489.55,Small Business,45-54,Gauteng
+C00798,Business,-246.53,Small Business,25-34,Mpumalanga
+C00405,Cheque,21598.22,Premium,35-44,Eastern Cape
+C00810,Student,21961.66,Everyday Banking,35-44,Kwazulu-Natal
+C00837,Business,4027.66,Young Professional,25-34,Gauteng
+C00240,Savings,6338.79,Young Professional,25-34,Eastern Cape
+C00110,Business,4754.95,Everyday Banking,45-54,Gauteng
+C00370,Business,9165.62,Small Business,45-54,Western Cape
+C00544,Business,27666.55,Everyday Banking,25-34,Free State
+C00048,Savings,2792.74,Young Professional,18-24,Mpumalanga
+C00323,Savings,2318.67,Everyday Banking,25-34,Gauteng
+C00183,Savings,1186.28,Everyday Banking,25-34,Free State
+C00041,Cheque,13293.97,Young Professional,35-44,Kwazulu-Natal
+C00496,Business,5229.87,Everyday Banking,35-44,Western Cape
+C00298,Cheque,32910.71,Everyday Banking,18-24,Kwazulu-Natal
+C00679,Savings,2422.84,Young Professional,18-24,Gauteng
+C00467,Student,9603.11,Premium,18-24,Gauteng
+C00664,Savings,6406.12,Young Professional,45-54,Western Cape
+C00511,Business,618.86,Small Business,35-44,Gauteng
+C00441,Business,4711.41,Young Professional,18-24,Western Cape
+C00172,Cheque,2075.88,Premium,35-44,Gauteng
+C00326,Student,2465.62,Everyday Banking,18-24,Kwazulu-Natal
+C00432,Savings,19500.5,Family Banking,35-44,Northern Cape
+C00322,Cheque,202.99,Everyday Banking,18-24,Western Cape
+C00818,Cheque,3264.22,Family Banking,25-34,Gauteng
+C00042,Business,3883.52,Everyday Banking,25-34,Gauteng
+C00082,Business,24370.28,Premium,35-44,Kwazulu-Natal
+C00037,Savings,3244.0,Everyday Banking,35-44,Western Cape
+C00546,Savings,3853.15,Everyday Banking,18-24,Gauteng
+C00715,Savings,3270.43,Everyday Banking,18-24,Gauteng
+C00066,Student,35117.13,Family Banking,18-24,Western Cape
+C00103,Savings,27118.81,Premium,25-34,North West
+C00437,Cheque,20527.8,Young Professional,18-24,Gauteng
+C00210,Savings,-601.22,Premium,35-44,Kwazulu-Natal
+C00809,Savings,28417.17,Everyday Banking,25-34,Gauteng
+C00119,Student,2070.8,Everyday Banking,35-44,Northern Cape
+C00004,Business,13198.32,Small Business,25-34,Gauteng
+C00565,Cheque,1407.18,Young Professional,25-34,Western Cape
+C00542,Student,5260.5,Young Professional,35-44,Gauteng
+C00351,Savings,7054.73,Everyday Banking,18-24,Eastern Cape
+C00816,Cheque,5294.86,Everyday Banking,25-34,Gauteng
+C00399,Savings,24435.3,Everyday Banking,45-54,Kwazulu-Natal
+C00786,Student,1805.28,Young Professional,35-44,Kwazulu-Natal
+C00063,Business,25587.68,Premium,25-34,Western Cape
+C00662,Savings,1576.81,Everyday Banking,65+,Western Cape
+C00704,Savings,24692.0,Family Banking,35-44,Eastern Cape
+C00346,Savings,1691.24,Everyday Banking,65+,Gauteng
+C00678,Savings,2128.4,Everyday Banking,45-54,Western Cape
+C00356,Cheque,8809.84,Everyday Banking,18-24,Gauteng
+C00117,Savings,23871.44,Premium,25-34,Limpopo
+C00438,Business,3694.68,Small Business,35-44,Gauteng
+C00132,Business,6464.4,Small Business,25-34,Gauteng
+C00746,Savings,-305.99,Young Professional,45-54,Free State
+C00773,Savings,3508.54,Family Banking,35-44,North West
+C00844,Cheque,1347.83,Everyday Banking,45-54,Eastern Cape
+C00564,Business,6054.73,Family Banking,55-64,Kwazulu-Natal
+C00302,Business,1602.43,Young Professional,45-54,Western Cape
+C00397,Savings,3278.96,Premium,45-54,Western Cape
+C00586,Savings,1821.91,Family Banking,18-24,Western Cape
+C00676,Student,4578.85,Young Professional,18-24,Gauteng
+C00515,Savings,1897.81,Young Professional,35-44,Kwazulu-Natal
+C00433,Business,8968.12,Small Business,25-34,Kwazulu-Natal
+C00418,Business,8439.15,Everyday Banking,25-34,Limpopo
+C00245,Savings,2747.52,Family Banking,35-44,Kwazulu-Natal
+C00145,Student,1531.26,Everyday Banking,35-44,Gauteng
+C00076,Cheque,5692.86,Everyday Banking,35-44,Kwazulu-Natal
+C00439,Savings,-113.44,Everyday Banking,65+,Free State
+C00763,Savings,6108.27,Young Professional,25-34,Western Cape
+C00731,Business,8484.9,Everyday Banking,45-54,Gauteng
+C00688,Business,12758.82,Small Business,25-34,Kwazulu-Natal
+C00778,Cheque,-1534.35,Family Banking,35-44,Gauteng
+C00231,Business,-466.77,Small Business,55-64,Free State
+C00169,Cheque,13738.44,Everyday Banking,25-34,Northern Cape
+C00181,Savings,19382.48,Premium,18-24,Eastern Cape
+C00243,Cheque,2803.32,Family Banking,35-44,Mpumalanga
+C00019,Business,7762.25,Everyday Banking,45-54,Eastern Cape
+C00476,Savings,24099.7,Young Professional,45-54,Gauteng
+C00609,Savings,31821.8,Premium,65+,Western Cape
+C00247,Cheque,4689.56,Family Banking,45-54,Western Cape
+C00219,Savings,1758.86,Family Banking,18-24,Gauteng
+C00115,Cheque,50775.15,Everyday Banking,18-24,Gauteng
+C00205,Savings,29037.75,Family Banking,18-24,Gauteng
+C00833,Cheque,40516.69,Everyday Banking,35-44,Eastern Cape
+C00333,Cheque,4181.81,Family Banking,35-44,Eastern Cape
+C00617,Savings,25835.3,Family Banking,25-34,Gauteng
+C00175,Cheque,2536.36,Everyday Banking,18-24,Western Cape
+C00630,Cheque,6144.06,Everyday Banking,45-54,Eastern Cape
+C00718,Savings,3690.72,Everyday Banking,55-64,North West
+C00154,Savings,2088.97,Family Banking,55-64,Mpumalanga
+C00815,Savings,36725.68,Family Banking,25-34,Mpumalanga
+C00317,Savings,4190.4,Everyday Banking,25-34,Western Cape
+C00287,Business,2252.06,Everyday Banking,45-54,Kwazulu-Natal
+C00410,Savings,27494.59,Young Professional,65+,Mpumalanga
+C00091,Cheque,4632.62,Young Professional,35-44,Kwazulu-Natal
+C00213,Cheque,28990.64,Young Professional,18-24,Eastern Cape
+C00270,Cheque,6461.08,Young Professional,25-34,North West
+C00727,Savings,5578.07,Young Professional,65+,Gauteng
+C00646,Business,13143.65,Everyday Banking,35-44,Western Cape
+C00805,Savings,2607.76,Everyday Banking,45-54,Eastern Cape
+C00812,Savings,9068.83,Family Banking,35-44,Western Cape
+C00047,Cheque,29936.19,Everyday Banking,45-54,Kwazulu-Natal
+C00606,Savings,4625.04,Everyday Banking,45-54,Western Cape
+C00720,Savings,17742.35,Young Professional,35-44,Gauteng
+C00160,Savings,119.07,Young Professional,25-34,Western Cape
+C00703,Business,19527.23,Young Professional,25-34,Kwazulu-Natal
+C00614,Savings,2157.7,Young Professional,35-44,Gauteng
+C00094,Cheque,9987.0,Everyday Banking,18-24,Gauteng
+C00753,Savings,8437.24,Family Banking,35-44,Gauteng
+C00040,Business,3258.24,Family Banking,25-34,Eastern Cape
+C00802,Business,-1528.47,Family Banking,55-64,Eastern Cape
+C00256,Savings,32223.02,Family Banking,55-64,North West
+C00311,Business,19901.01,Small Business,45-54,Limpopo
+C00429,Business,2685.64,Small Business,18-24,Northern Cape
+C00116,Cheque,14148.99,Everyday Banking,45-54,Kwazulu-Natal
+C00064,Business,4061.49,Small Business,25-34,Kwazulu-Natal
+C00357,Student,5368.5,Premium,18-24,North West
+C00665,Business,15313.91,Small Business,25-34,Kwazulu-Natal
+C00273,Savings,15954.58,Premium,65+,Kwazulu-Natal
+C00367,Savings,7392.91,Premium,65+,Western Cape
+C00187,Student,2821.26,Everyday Banking,25-34,Kwazulu-Natal
+C00628,Business,31999.94,Small Business,18-24,Limpopo
+C00612,Savings,6660.19,Young Professional,25-34,Gauteng
+C00295,Business,11085.49,Small Business,45-54,Kwazulu-Natal
+C00608,Business,23474.11,Everyday Banking,35-44,Free State
+C00092,Savings,-428.94,Premium,65+,Mpumalanga
+C00846,Cheque,3911.8,Young Professional,18-24,Gauteng
+C00659,Savings,6028.14,Everyday Banking,45-54,Kwazulu-Natal
+C00454,Savings,13589.21,Everyday Banking,18-24,North West
+C00081,Business,6361.53,Young Professional,35-44,Gauteng
+C00201,Savings,1320.62,Family Banking,35-44,Kwazulu-Natal
+C00744,Business,8393.98,Small Business,25-34,Gauteng
+C00771,Business,2534.48,Family Banking,25-34,Kwazulu-Natal
+C00089,Savings,36667.44,Family Banking,18-24,Kwazulu-Natal
+C00813,Business,1319.25,Small Business,35-44,Gauteng
+C00053,Savings,29685.19,Everyday Banking,35-44,Eastern Cape
+C00272,Cheque,16495.69,Premium,35-44,Gauteng
+C00535,Business,2948.18,Everyday Banking,25-34,Limpopo
+C00724,Business,9913.76,Small Business,18-24,Limpopo
+C00755,Savings,7930.39,Family Banking,18-24,Free State
+C00170,Savings,5907.08,Everyday Banking,65+,Limpopo
+C00265,Business,5241.84,Small Business,35-44,Kwazulu-Natal
+C00425,Savings,2172.32,Everyday Banking,65+,Kwazulu-Natal
+C00626,Business,21078.72,Small Business,35-44,North West
+C00130,Business,776.26,Young Professional,65+,Gauteng
+C00036,Savings,7478.2,Premium,35-44,Gauteng
+C00163,Business,11010.81,Small Business,18-24,Kwazulu-Natal
+C00754,Savings,1409.13,Everyday Banking,35-44,Gauteng
+C00124,Savings,3344.38,Everyday Banking,35-44,Western Cape
+C00543,Savings,20059.34,Family Banking,45-54,Gauteng
+C00587,Cheque,5832.27,Premium,35-44,Western Cape
+C00151,Savings,5014.48,Everyday Banking,25-34,Gauteng
+C00789,Savings,21479.95,Family Banking,25-34,Kwazulu-Natal
+C00174,Savings,1277.13,Young Professional,18-24,Kwazulu-Natal
+C00451,Business,16691.18,Premium,25-34,Gauteng
+C00138,Business,3910.26,Young Professional,35-44,Limpopo
+C00278,Savings,5371.39,Family Banking,45-54,Gauteng
+C00747,Student,36310.16,Young Professional,18-24,Western Cape
+C00629,Cheque,2774.34,Young Professional,35-44,Mpumalanga
+C00784,Cheque,741.96,Premium,25-34,Kwazulu-Natal
+C00359,Cheque,23463.3,Young Professional,18-24,Gauteng
+C00373,Cheque,14906.7,Young Professional,25-34,Western Cape
+C00633,Student,27982.43,Everyday Banking,35-44,Free State
+C00461,Cheque,415.52,Young Professional,25-34,Kwazulu-Natal
+C00824,Cheque,16376.18,Young Professional,65+,Gauteng
+C00208,Cheque,28950.42,Family Banking,25-34,Western Cape
+C00692,Student,17808.46,Everyday Banking,35-44,Gauteng
+C00398,Business,7563.5,Young Professional,45-54,Northern Cape
+C00739,Cheque,7529.27,Family Banking,55-64,Eastern Cape
+C00074,Business,4888.89,Small Business,18-24,Western Cape
+C00657,Student,1921.83,Young Professional,18-24,Kwazulu-Natal
+C00137,Savings,21433.71,Family Banking,18-24,Kwazulu-Natal
+C00471,Business,23817.58,Family Banking,35-44,Eastern Cape
+C00562,Business,40374.28,Small Business,18-24,Free State
+C00101,Student,8722.28,Everyday Banking,35-44,Free State
+C00787,Savings,7347.05,Everyday Banking,55-64,Kwazulu-Natal
+C00168,Savings,79.7,Everyday Banking,25-34,Mpumalanga
+C00368,Business,16828.87,Small Business,35-44,Eastern Cape
+C00470,Cheque,1642.62,Family Banking,25-34,Kwazulu-Natal
+C00031,Business,10092.95,Small Business,25-34,Gauteng
+C00012,Cheque,4913.2,Everyday Banking,25-34,Western Cape
+C00409,Business,216.32,Family Banking,55-64,Gauteng
+C00242,Savings,4024.7,Everyday Banking,45-54,Gauteng
+C00788,Business,6349.98,Small Business,35-44,Gauteng
+C00343,Savings,2469.83,Everyday Banking,65+,Gauteng
+C00766,Savings,11702.64,Everyday Banking,35-44,Kwazulu-Natal
+C00258,Business,20606.74,Everyday Banking,18-24,Kwazulu-Natal
+C00155,Savings,26919.8,Everyday Banking,45-54,Eastern Cape
+C00192,Cheque,23217.16,Everyday Banking,45-54,Limpopo
+C00393,Cheque,33763.64,Family Banking,35-44,Gauteng
+C00839,Cheque,3536.74,Premium,25-34,Gauteng
+C00029,Business,7383.2,Premium,35-44,Limpopo
+C00374,Savings,16653.66,Everyday Banking,35-44,Kwazulu-Natal
+C00693,Cheque,6224.78,Young Professional,18-24,Gauteng
+C00779,Savings,21626.06,Family Banking,25-34,Limpopo
+C00056,Cheque,9644.74,Family Banking,18-24,Western Cape
+C00607,Student,3624.68,Everyday Banking,18-24,North West
+C00050,Student,26620.13,Family Banking,55-64,Eastern Cape
+C00492,Cheque,1404.47,Family Banking,25-34,Western Cape
+C00505,Student,14138.8,Young Professional,18-24,Kwazulu-Natal
+C00384,Savings,3023.81,Family Banking,25-34,Gauteng
+C00829,Savings,2493.1,Family Banking,25-34,Kwazulu-Natal
+C00250,Savings,2829.55,Premium,65+,Western Cape
+C00107,Cheque,6634.5,Everyday Banking,25-34,Limpopo
+C00194,Savings,3281.33,Everyday Banking,45-54,Gauteng
+C00758,Cheque,1061.78,Family Banking,25-34,Western Cape
+C00760,Student,1865.33,Young Professional,18-24,Western Cape
+C00380,Student,12458.49,Family Banking,25-34,Mpumalanga
+C00488,Cheque,18117.04,Everyday Banking,18-24,Gauteng
+C00239,Student,3889.68,Everyday Banking,25-34,Western Cape
+C00804,Cheque,2404.94,Everyday Banking,25-34,Gauteng
+C00808,Savings,4198.33,Everyday Banking,35-44,Kwazulu-Natal
+C00453,Savings,1346.84,Everyday Banking,35-44,Eastern Cape
+C00221,Cheque,25546.01,Everyday Banking,18-24,Gauteng
+C00847,Business,26077.84,Everyday Banking,25-34,Kwazulu-Natal
+C00450,Savings,8242.5,Family Banking,18-24,Gauteng
+C00459,Business,2549.5,Family Banking,45-54,Kwazulu-Natal
+C00435,Savings,9427.93,Young Professional,25-34,Western Cape
+C00653,Savings,3102.97,Family Banking,45-54,Gauteng
+C00485,Business,23301.86,Everyday Banking,35-44,Gauteng
+C00223,Savings,2710.83,Everyday Banking,45-54,Limpopo
+C00009,Student,4727.01,Everyday Banking,65+,Free State
+C00737,Savings,2308.53,Family Banking,35-44,Western Cape
+C00736,Cheque,3190.46,Everyday Banking,25-34,Eastern Cape
+C00209,Savings,8287.74,Everyday Banking,35-44,Western Cape
+C00212,Savings,3958.47,Everyday Banking,18-24,Northern Cape
+C00623,Savings,53888.6,Family Banking,25-34,Gauteng
+C00299,Cheque,7826.14,Young Professional,18-24,Limpopo
+C00414,Savings,11374.35,Everyday Banking,18-24,Mpumalanga
+C00714,Student,6385.34,Everyday Banking,18-24,Western Cape
+C00594,Savings,10591.77,Family Banking,35-44,Gauteng
+C00331,Savings,15167.98,Everyday Banking,55-64,Gauteng
+C00229,Savings,1621.04,Family Banking,35-44,Western Cape
+C00580,Savings,6669.81,Everyday Banking,25-34,Western Cape
+C00280,Business,12946.0,Everyday Banking,25-34,Gauteng
+C00261,Business,5329.48,Young Professional,25-34,Kwazulu-Natal
+C00615,Cheque,6582.43,Young Professional,35-44,Western Cape
+C00235,Student,13288.79,Everyday Banking,18-24,Kwazulu-Natal
+C00283,Savings,2823.27,Young Professional,45-54,Western Cape
+C00274,Cheque,1122.94,Family Banking,25-34,Gauteng
+C00649,Cheque,-354.03,Young Professional,18-24,Eastern Cape
+C00095,Business,21055.65,Small Business,45-54,Gauteng
+C00445,Cheque,9100.4,Family Banking,25-34,Limpopo
+C00539,Business,22687.88,Family Banking,18-24,Gauteng
+C00674,Cheque,5121.86,Everyday Banking,65+,Western Cape
+C00086,Cheque,34999.26,Young Professional,25-34,Western Cape
+C00122,Student,1686.54,Family Banking,18-24,Gauteng
+C00529,Student,4137.26,Everyday Banking,35-44,Gauteng
+C00113,Savings,20878.17,Young Professional,45-54,Kwazulu-Natal
+C00803,Cheque,12538.25,Young Professional,25-34,Kwazulu-Natal
+C00600,Savings,5998.31,Everyday Banking,35-44,Kwazulu-Natal
+C00547,Student,4456.79,Family Banking,55-64,Eastern Cape
+C00550,Business,28025.95,Young Professional,35-44,Western Cape
+C00554,Student,13197.63,Everyday Banking,45-54,Gauteng
+C00159,Cheque,13359.92,Young Professional,18-24,Western Cape
+C00017,Cheque,4983.91,Everyday Banking,18-24,Free State
+C00531,Business,3884.74,Small Business,65+,Western Cape
+C00661,Savings,6871.48,Everyday Banking,45-54,Kwazulu-Natal
+C00593,Business,5071.59,Young Professional,35-44,Limpopo
+C00540,Savings,13158.06,Everyday Banking,35-44,Eastern Cape
+C00147,Savings,7182.34,Family Banking,18-24,Gauteng
+C00417,Business,506.0,Premium,25-34,Mpumalanga
+C00376,Cheque,6366.83,Young Professional,18-24,Western Cape
+C00253,Cheque,5073.1,Everyday Banking,25-34,Northern Cape
+C00781,Savings,4217.04,Everyday Banking,18-24,Western Cape
+C00381,Student,8197.63,Everyday Banking,25-34,Gauteng
+C00840,Savings,-695.6,Family Banking,45-54,Kwazulu-Natal
+C00316,Business,4798.14,Everyday Banking,25-34,Western Cape
+C00551,Savings,26588.01,Premium,25-34,Gauteng
+C00822,Savings,6703.8,Young Professional,25-34,Free State
+C00352,Cheque,6579.74,Family Banking,55-64,Free State
+C00419,Business,4534.62,Small Business,45-54,Gauteng
+C00598,Cheque,3075.4,Family Banking,25-34,Gauteng
+C00537,Business,3458.39,Young Professional,35-44,Western Cape
+C00202,Business,1156.52,Young Professional,55-64,Mpumalanga
+C00404,Savings,5556.61,Young Professional,25-34,Kwazulu-Natal
+C00458,Business,6179.92,Small Business,65+,Kwazulu-Natal
+C00759,Savings,6518.47,Family Banking,25-34,Gauteng
+C00578,Savings,3711.65,Everyday Banking,35-44,Limpopo
+C00575,Savings,12907.29,Everyday Banking,18-24,Gauteng
+C00133,Business,3199.09,Everyday Banking,45-54,Northern Cape
+C00669,Savings,2775.52,Family Banking,55-64,Gauteng
+C00521,Savings,4825.52,Everyday Banking,35-44,Mpumalanga
+C00671,Business,4360.06,Everyday Banking,18-24,Western Cape
+C00726,Business,11544.62,Everyday Banking,18-24,Western Cape
+C00084,Savings,10219.9,Everyday Banking,18-24,Gauteng
+C00668,Savings,6385.34,Family Banking,35-44,Western Cape
+C00603,Cheque,5519.56,Premium,45-54,Gauteng
+C00590,Savings,3081.63,Premium,35-44,Gauteng
+C00452,Business,1325.95,Young Professional,35-44,Gauteng
+C00611,Cheque,17353.83,Young Professional,45-54,Unknown
+C00772,Cheque,2816.17,Family Banking,25-34,Gauteng
+C00149,Savings,-712.19,Everyday Banking,55-64,Western Cape
+C00666,Business,29754.35,Young Professional,25-34,Kwazulu-Natal
+C00709,Savings,29477.27,Everyday Banking,25-34,Mpumalanga
+C00473,Student,4642.42,Family Banking,18-24,Western Cape
+C00330,Business,2724.77,Young Professional,18-24,Gauteng
+C00499,Savings,1307.04,Family Banking,45-54,Kwazulu-Natal
+C00165,Savings,3284.48,Everyday Banking,35-44,Kwazulu-Natal
+C00057,Savings,4604.85,Everyday Banking,65+,Western Cape
+C00395,Cheque,6019.22,Everyday Banking,35-44,Kwazulu-Natal
