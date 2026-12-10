@@ -21,33 +21,6 @@ CREATE TABLE merchants (
     merchant_category VARCHAR(100) UNIQUE NOT NULL
 );
 
--- 4. TRANSACTIONS TABLE
-CREATE TABLE transactions (
-    transaction_id VARCHAR(30) PRIMARY KEY,
-    customer_id VARCHAR(20),
-    channel_id INT,
-    merchant_id INT,
-    transaction_date DATE,
-    transaction_type VARCHAR(50),
-    transaction_amount NUMERIC(12,2),
-    transaction_fee NUMERIC(10,2),
-    transaction_status VARCHAR(50),
-    fraud_flag BOOLEAN,
-
-    -- Foreign key relationships
-    CONSTRAINT fk_customer
-        FOREIGN KEY (customer_id)
-        REFERENCES customers(customer_id),
-
-    CONSTRAINT fk_channel
-        FOREIGN KEY (channel_id)
-        REFERENCES channels(channel_id),
-
-    CONSTRAINT fk_merchant
-        FOREIGN KEY (merchant_id)
-        REFERENCES merchants(merchant_id)
-);
-
 
 -- 1. Load Customers
 COPY customers(customer_id, account_type, account_balance, customer_segment, age_band, province)
