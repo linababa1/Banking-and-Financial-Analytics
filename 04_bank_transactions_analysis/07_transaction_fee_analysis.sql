@@ -1,9 +1,5 @@
 -- Question: How do transaction fees vary by channel, account type, and transaction type?
 
-SELECT * FROM transactions
-select * from customers;
-SELECT * FROM channels;
-
 SELECT
     transaction_type,
     customers.account_type,
