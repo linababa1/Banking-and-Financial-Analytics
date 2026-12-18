@@ -1,0 +1,24 @@
+"channel_name","merchant_category","transaction_type","transaction_status","flagged_transacions","total_flagged_amounts","avg_flagged_amount","fraud_flag"
+"Eft","Salary","Credit","Successful","4","60151.95","15037.99",1
+"Online Banking","Fuel","Credit","Successful","2","2929.94","1464.97",1
+"Card Payment","Utilities","Debit","Successful","2","2032.53","1016.27",1
+"Online Banking","Retail","Debit","Successful","2","1141.03","570.52",1
+"Card Payment","Groceries","Debit","Successful","2","508.23","254.12",1
+"Eft","Other","Credit","Declined","1","21450.63","21450.63",1
+"Online Banking","Transport","Credit","Successful","1","2054.36","2054.36",1
+"Mobile App","Education","Debit","Successful","1","1842.30","1842.30",1
+"Mobile App","Retail","Debit","Successful","1","1705.43","1705.43",1
+"Atm","Groceries","Debit","Successful","1","1259.25","1259.25",1
+"Mobile App","Restaurants","Debit","Successful","1","1021.75","1021.75",1
+"Mobile App","Education","Credit","Successful","1","954.17","954.17",1
+"Atm","Cash Withdrawal","Debit","Successful","1","911.17","911.17",1
+"Mobile App","Transfer","Debit","Successful","1","717.93","717.93",1
+"Mobile App","Groceries","Debit","Successful","1","636.96","636.96",1
+"Branch","Transport","Credit","Successful","1","478.40","478.40",1
+"Card Payment","Healthcare","Debit","Successful","1","466.33","466.33",1
+"Eft","Transfer","Credit","Successful","1","441.84","441.84",1
+"Mobile App","Other","Debit","Declined","1","310.94","310.94",1
+"Online Banking","Other","Debit","Successful","1","298.12","298.12",1
+"Mobile App","Healthcare","Debit","Successful","1","235.26","235.26",1
+"Card Payment","Fuel","Debit","Successful","1","216.72","216.72",1
+"Atm","Retail","Debit","Successful","1","134.49","134.49",1
